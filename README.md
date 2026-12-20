@@ -30,18 +30,18 @@ A C language mini project that performs arithmetic operations on multiple polyno
 ## Sample Input:
 Enter number of polynomials: 2
 
-Enter number of terms for polynomial 1: 3
-Enter coefficient and exponent: 3 3
-Enter coefficient and exponent: 4 2
-Enter coefficient and exponent: 5 0
+Enter number of terms for polynomial 1: 3.
+Enter coefficient and exponent: 3 3.
+Enter coefficient and exponent: 4 2.
+Enter coefficient and exponent: 5 0.
 
 Enter number of terms for polynomial 2: 3
-Enter coefficient and exponent: 2 2
-Enter coefficient and exponent: 1 1
-Enter coefficient and exponent: 2 0
+Enter coefficient and exponent: 2 2.
+Enter coefficient and exponent: 1 1.
+Enter coefficient and exponent: 2 0.
 ## Sample Polynomials:
-P1(x) = 3x^3 + 4x^2 + 5
-P2(x) = 2x^2 + x + 2
+P1(x) = 3x^3 + 4x^2 + 5.
+P2(x) = 2x^2 + x + 2.
 Addition:
 
 P1(x) + P2(x) = 3x^3 + 6x^2 + x + 7
