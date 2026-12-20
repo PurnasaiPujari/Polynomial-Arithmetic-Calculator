@@ -20,15 +20,14 @@ A C language mini project that performs arithmetic operations on multiple polyno
 ## Project Structure
 
 ```text
+
 Polynomial-Arithmetic-Calculator/
 │
-├── src/
-│   ├── main.c
-│   ├── polynomial.c
-│   └── polynomial.h
-│
-├── README.md
-└── .gitignore
+├── main.c       // Main program and menu
+├── poly.c       // Polynomial operations
+├── poly.h       // Structure and function declarations
+└── README.md    // Project documentation
+
 ```
 ##  Sample Input
 
